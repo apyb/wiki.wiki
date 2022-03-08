@@ -16,7 +16,7 @@
 ## Após posse da nova gestão
 - Fiscal
   - [ ] Banco do Brasil 
-     - [ ] Futura presidente e diretora financeira solicitar acesso à conta corrente em qualquer agência do BB. É necessário levar uma cópia simples da ata da assembleia onde a nova direção foi eleita, um comprovante de residência e um documento com foto (RG ou CNH). Importante, garanta ter os seguintes dados após visita à agência do BB:
+     - [ ] Nova presidente e diretora financeira solicitar acesso à conta corrente em qualquer agência do BB. É necessário levar uma cópia simples da ata da assembleia onde a nova direção foi eleita, um comprovante de residência e um documento com foto (RG ou CNH). Importante, garanta ter os seguintes dados após visita à agência do BB:
         * Senha de seis dígitos da conta corrente (necessária para realizar transferências offline);
         * Senha de oito dígitos da conta corrente (necessária para realizar transferências online);
         * Chave J (necessária para acessar o internet banking);
