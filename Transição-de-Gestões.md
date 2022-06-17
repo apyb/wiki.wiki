@@ -22,5 +22,6 @@
         * Chave J (necessária para acessar o internet banking);
         * Senha da chave J (necessária para acessar o internet banking);
         * Registrar seu telefone para 2FA;
+        * Usuário definida como administradora do internet banking;
   - [ ] PagSeguro
     - [ ] Registrar o telefone celular da presidente ou diretora financeira no PagSegura, necessário para confirmar alterações e transações na conta.
