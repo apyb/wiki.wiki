@@ -25,3 +25,11 @@ Em mãos do comprovante da transferência do reembolso, a APyB precisa clicar no
 2. Salva PDF na pasta "Despesas" no Google Drive, com o mesmo nome do arquivo PDF gerado na etapa 2.
 3. Exclui PDF com comprovantes dos gastos na pasta "A Pagar"
 4. Envia e-mail de confirmação para APyB, com cópia para solicitante e comprovante anexado, informando que reembolso foi transferido.
+
+## Remessa recebida do exterior
+
+Após a empresa terceira realizar o pagamento do valor, a diretoria precisa fechar o câmbio da transação para que o valor seja de fato adicionado ao saldo da conta corrente.
+
+### Valor inferior a USD 3.000
+
+Caso o valor recebido seja inferior a USD 3.000,00 (três mil dólares), é possível realizar esse processo diretamente no internet banking. Basta acessar a opção "Central de Câmbio >> Remessa recebida do exterior". O pagamento da empresa terceira deverá aparecer na lista de remessas. Então, clique no mesmo e preencha os campos "Finalidade" como "Participação em Feira" e "Modalidade" como "Remessa do exterior". Verifique as informações de cotação da moeda exterior assim como valor de IOF e confirme o câmbio do dia. Pronto, em questão de minutos o montante já deverá aparecer no saldo da conta.
