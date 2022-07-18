@@ -33,3 +33,7 @@ Após a empresa terceira realizar o pagamento do valor, a diretoria precisa fech
 ### Valor inferior a USD 3.000
 
 Caso o valor recebido seja inferior a USD 3.000,00 (três mil dólares), é possível realizar esse processo diretamente no internet banking. Basta acessar a opção "Central de Câmbio >> Remessa recebida do exterior". O pagamento da empresa terceira deverá aparecer na lista de remessas. Então, clique no mesmo e preencha os campos "Finalidade" como "Participação em Feira" e "Modalidade" como "Remessa do exterior". Verifique as informações de cotação da moeda exterior assim como valor de IOF e confirme o câmbio do dia. Pronto, em questão de minutos o montante já deverá aparecer no saldo da conta.
+
+### Valor superior a USD 3.000
+
+O processo é igual ao anterior, porém será necessário ter em mãos o Invoice enviado para a empresa terceira, assim como o contrato assinado na parceria. Estes arquivos serão anexados ao fechamento do câmbio da remessa do exterior no Internet Banking do BB.
